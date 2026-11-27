@@ -1,6 +1,6 @@
 # Overview
 
-> Guide for Mana Vault 0.29.0. The in-app About guide is the source for these pages.
+> Guide for Mana Vault 0.45.2. The in-app About guide is the source for these pages.
 
 Mana Vault is a self-hosted Magic: The Gathering collection and deck manager for one household or a small group, run on your own server and used from a desktop browser, a phone browser or the Android app. Each person signs in to their own account with their own collections and decks.
 
@@ -38,6 +38,7 @@ Card search is where cards are found. From a search result a card is added to th
 | [Collections](https://github.com/Shwhat/mana-vault/wiki/collections) | Collections, where new cards go, copy details, filter tags, the binder layout, picking rows, removing and moving cards |
 | [Set completion](https://github.com/Shwhat/mana-vault/wiki/set-completion) | Linking sets, completion and finish rules, missing cards and exports |
 | [Decks](https://github.com/Shwhat/mana-vault/wiki/decks) | Formats, zones, linking deck cards to collection copies, building, the ownership check, renaming and deleting decks |
+| [Play table](https://github.com/Shwhat/mana-vault/wiki/play-table) | Engine AI, manual solo, private two- or four-player Commander tables and current limitations |
 | [Prices and statistics](https://github.com/Shwhat/mana-vault/wiki/prices-and-statistics) | Prices, values, sorting by price and the Statistics tabs |
 | [Wishlists and trading](https://github.com/Shwhat/mana-vault/wiki/wishlists-and-trading) | Wishlists, cards for trade, saved trades, trading with other accounts, matches and the trade binder |
 | [Proxies and the card maker](https://github.com/Shwhat/mana-vault/wiki/proxies) | The print list, sheet settings, PDF and MPC exports, and making custom cards and custom sets |
