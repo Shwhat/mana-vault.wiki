@@ -1,6 +1,6 @@
 # Overview
 
-> Guide for Mana Vault 0.46.0. The in-app About guide is the source for these pages.
+> Guide for Mana Vault 0.47.0. The in-app About guide is the source for these pages.
 
 Mana Vault is a self-hosted Magic: The Gathering collection and deck manager for one household or a small group, run on your own server and used from a desktop browser, a phone browser or the Android app. Each person signs in to their own account with their own collections and decks.
 
