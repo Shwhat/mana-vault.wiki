@@ -1,8 +1,10 @@
 # Overview
 
-> Guide for Mana Vault 0.61.0. The in-app About guide is the source for these pages.
+> Guide for ManaWorks Vault 0.61.0. The in-app About guide is the source for these pages.
 
-Mana Vault is a self-hosted Magic: The Gathering collection and deck manager for one household or a small group, run on your own server and used from a desktop browser, a phone browser or the Android app. Each person signs in to their own account with their own collections and decks.
+Part of [ManaWorks](https://github.com/Shwhat/ManaWorks). Collect. Create. Organize. Build.
+
+ManaWorks Vault is a self-hosted Magic: The Gathering collection and deck manager for one household or a small group, run on your own server and used from a desktop browser, a phone browser or the Android app. Each person signs in to their own account with their own collections and decks.
 
 | Area | What it holds |
 |---|---|
@@ -31,7 +33,7 @@ Card search is where cards are found. From a search result a card is added to th
 
 | Page | Covers |
 |---|---|
-| [Capabilities](https://github.com/Shwhat/mana-vault/wiki/capabilities) | What Mana Vault can do today, and what is planned |
+| [Capabilities](https://github.com/Shwhat/mana-vault/wiki/capabilities) | What ManaWorks Vault can do today, and what is planned |
 | [Getting started](https://github.com/Shwhat/mana-vault/wiki/getting-started) | First sign-in, loading the card database and adding the first cards |
 | [Screen layout](https://github.com/Shwhat/mana-vault/wiki/screen-layout) | Menus, mode tabs, panels, workspaces, status bar and the phone layout |
 | [Card search](https://github.com/Shwhat/mana-vault/wiki/card-search) | The search box, filter syntax and the Filters panel |
@@ -53,7 +55,7 @@ Card search is where cards are found. From a search result a card is added to th
 | [Android app](https://github.com/Shwhat/mana-vault/wiki/android-app) | Installing the app, signing in a phone, offline use and sync, scanning, notifications and updates |
 | [Storage and backups](https://github.com/Shwhat/mana-vault/wiki/storage-and-backups) | What is stored, how to back up and restore |
 | [Settings and shortcuts](https://github.com/Shwhat/mana-vault/wiki/settings-and-shortcuts) | Preferences, themes, undo and every keyboard shortcut |
-| [Messages](https://github.com/Shwhat/mana-vault/wiki/messages) | Every message Mana Vault shows, its cause and what to do |
-| [Glossary](https://github.com/Shwhat/mana-vault/wiki/glossary) | Terms with a specific meaning in Mana Vault |
+| [Messages](https://github.com/Shwhat/mana-vault/wiki/messages) | Every message ManaWorks Vault shows, its cause and what to do |
+| [Glossary](https://github.com/Shwhat/mana-vault/wiki/glossary) | Terms with a specific meaning in ManaWorks Vault |
 | [Technical](https://github.com/Shwhat/mana-vault/wiki/technical) | Architecture, installation, configuration and components |
 | [Release notes](https://github.com/Shwhat/mana-vault/wiki/release-notes) | What changed in each update |
