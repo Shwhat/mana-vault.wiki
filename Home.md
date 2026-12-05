@@ -1,6 +1,6 @@
 # Overview
 
-> Guide for ManaWorks Vault 0.61.1. The in-app About guide is the source for these pages.
+> Guide for ManaWorks Vault 0.61.2. The in-app About guide is the source for these pages.
 
 Part of [ManaWorks](https://github.com/Shwhat/ManaWorks). Collect. Create. Organize. Build.
 
